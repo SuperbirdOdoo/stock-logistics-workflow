@@ -7,9 +7,9 @@
     "development_status": "Beta",
     "category": "Warehouse Management",
     "website": "https://github.com/OCA/stock-logistics-workflow",
-    "author": "Camptocamp, Odoo Community Association (OCA)",
+    "author": "Camptocamp, BCIM, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "installable": True,
     "depends": ["stock"],
-    "data": ["views/stock_quant_package.xml"],
+    "data": ["views/stock_package.xml"],
 }
