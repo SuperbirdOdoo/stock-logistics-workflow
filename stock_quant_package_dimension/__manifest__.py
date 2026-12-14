@@ -11,10 +11,6 @@
     "license": "AGPL-3",
     "application": False,
     "installable": True,
-    "depends": [
-        "stock",
-        "product_packaging_dimension",
-        "stock_quant_package_product_packaging",
-    ],
-    "data": ["views/stock_quant_package.xml"],
+    "depends": ["stock"],
+    "data": ["views/stock_package.xml"],
 }
